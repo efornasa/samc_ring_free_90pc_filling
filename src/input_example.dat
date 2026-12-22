@@ -1,0 +1,8 @@
+dim		3
+L		16 pbc
+L		8 cbc
+L		4 cbc
+n_configs	10
+n_decorr_steps	2560
+output		1
+no_rings	0
